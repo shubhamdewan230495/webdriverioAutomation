@@ -1,0 +1,2 @@
+stale element reference: WebDriverError: stale element reference: stale element not found in the current frame
+  (Session info: chrome=142.0.7444.162) when running "element/f.9475398FA63D0B2804C38EC68E07F8CC.d.96797F1BC19EBB15F4E3BF328B3A2A7F.e.64/enabled" with method "GET"
